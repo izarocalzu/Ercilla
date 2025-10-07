@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ercilla", "Ercilla.csproj", "{698BDDCC-1543-4450-BBA1-E42EE7E7F48F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{698BDDCC-1543-4450-BBA1-E42EE7E7F48F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{698BDDCC-1543-4450-BBA1-E42EE7E7F48F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{698BDDCC-1543-4450-BBA1-E42EE7E7F48F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{698BDDCC-1543-4450-BBA1-E42EE7E7F48F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
